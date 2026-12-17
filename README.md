@@ -10,6 +10,8 @@ Este Trabalho de Conclusão de Curso investiga como o Sinapse trata dados pessoa
 | Instituição | Escola Politécnica e de Artes, Pontifícia Universidade Católica de Goiás (PUC Goiás) |
 | Local e ano | Goiânia, 2026 |
 
+**Monografia completa:** [Leia no Repositório Acadêmico da PUC Goiás](https://repositorio.pucgoias.edu.br/jspui/handle/123456789/11819).
+
 ## Contexto e pergunta de pesquisa
 
 O **Sinapse** apoia o acompanhamento remoto de participantes de pesquisas em saúde. No contexto estudado, combina uma interface web para a equipe de pesquisa e o chatbot **Serena**, no Telegram, para a interação com participantes. Entre os recursos observados estão o cadastro de participantes, a programação de mensagens e questionários e a consulta de relatórios de acompanhamento.
